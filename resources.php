@@ -1,0 +1,4 @@
+<?php
+require_once __DIR__ . '/../includes/db.php';
+header('Content-Type: application/json; charset=utf-8');
+try{$db=db_connect();$resources=$db->query('SELECT id,title,description,content,category,updated_at FROM health_resources WHERE is_published=1 ORDER BY id')->fetch_all(MYSQLI_ASSOC);$tips=$db->query('SELECT id,title,content FROM health_tips WHERE is_active=1 ORDER BY id')->fetch_all(MYSQLI_ASSOC);$immunizations=$db->query('SELECT id,vaccine,recommended_week,purpose FROM health_immunizations WHERE is_active=1 ORDER BY id')->fetch_all(MYSQLI_ASSOC);log_activity('resources_loaded','Loaded published health resources');echo json_encode(['ok'=>true,'resources'=>$resources,'tips'=>$tips,'immunizations'=>$immunizations],JSON_UNESCAPED_UNICODE);}catch(Throwable $e){http_response_code(500);echo json_encode(['ok'=>false,'message'=>'Unable to load health resources.']);}
