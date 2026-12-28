@@ -1,0 +1,643 @@
+/* ============================================
+   RHU SAN ISIDRO
+   PREGNANT HEALTHCARE BOOKING
+   BOOTSTRAP 5 CUSTOM CSS
+============================================ */
+
+
+/* ============================================
+   RESET
+============================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #ffffff;
+    color: #111111;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* ============================================
+   COLOR VARIABLES
+============================================ */
+
+:root {
+    --primary: #B85F70;
+    --primary-dark: #914657;
+    --primary-light: #efc6d3;
+    --pink: #EC2B76;
+    --blue: #3565d4;
+    --white: #ffffff;
+    --black: #111111;
+}
+
+
+/* ============================================
+   TOP BANNER
+============================================ */
+
+.top-banner {
+    background-color: var(--primary);
+    padding: 22px 15px;
+    border-bottom: 4px solid var(--primary-dark);
+}
+
+.top-banner h2 {
+    color: #ffffff;
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+
+/* ============================================
+   MAIN BACKGROUND
+============================================ */
+
+.main-background {
+    position: relative;
+    width: 100%;
+    min-height: calc(100vh - 100px);
+    overflow: hidden;
+}
+
+
+/* ============================================
+   BACKGROUND IMAGE
+============================================ */
+
+.background-image {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center 30%;
+
+    z-index: 0;
+}
+
+
+/* ============================================
+   OVERLAY
+============================================ */
+
+.background-overlay {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.25);
+
+    z-index: 1;
+}
+
+
+/* ============================================
+   HERO
+============================================ */
+
+.hero-section {
+    position: relative;
+    z-index: 2;
+
+    min-height: 500px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 60px 0 30px;
+}
+
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+}
+
+
+/* ============================================
+   LOGO
+============================================ */
+
+.logo-badge {
+    width: 100px;
+    height: 100px;
+
+    background-color: #ffffff;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 20px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 4px 12px rgba(0, 0, 0, 0.20);
+}
+
+
+.logo-image {
+    width: 75px;
+    height: 75px;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+
+/* ============================================
+   WELCOME
+============================================ */
+
+.welcome-heading {
+    font-size: 5rem;
+
+    color: #ffffff;
+
+    font-weight: 500;
+
+    line-height: 1;
+
+    text-shadow:
+        1px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+
+/* ============================================
+   BRAND
+============================================ */
+
+.brand-heading {
+    font-size: 3.5rem;
+
+    margin-top: 0;
+    margin-bottom: 25px;
+
+    font-weight: 600;
+
+    text-shadow:
+        1px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+
+.pink-text {
+    color: var(--pink);
+    padding-right: 8px;
+}
+
+
+.blue-text {
+    color: var(--blue);
+}
+
+
+/* ============================================
+   BUTTONS
+============================================ */
+
+.button-container .btn,
+.btn {
+    display: inline-block;
+
+    padding: 12px 30px;
+
+    min-width: 115px;
+
+    font-size: 1rem;
+
+    font-weight: 600;
+
+    color: #333333;
+
+    background-color: #f3f3f3;
+
+    border: 1px solid #bbbbbb;
+
+    border-radius: 25px;
+
+    text-decoration: none;
+
+    box-shadow:
+        0 2px 4px rgba(0, 0, 0, 0.1);
+
+    transition:
+        all 0.2s ease;
+}
+
+
+.button-container .btn:hover,
+.btn:hover {
+    background-color: var(--primary);
+
+    border-color: var(--primary);
+
+    color: #ffffff;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 5px 10px rgba(0, 0, 0, 0.25);
+}
+
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+
+/* ============================================
+   FEATURES
+============================================ */
+
+.features-container {
+    position: relative;
+
+    z-index: 2;
+
+    padding: 25px 0 60px;
+}
+
+
+.section-title {
+    color: #ffffff;
+
+    font-size: 2rem;
+
+    font-weight: 600;
+
+    text-shadow:
+        1px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+
+/* ============================================
+   FEATURE TOGGLE BUTTON
+============================================ */
+
+.feature-toggle {
+    background-color: #ffffff;
+    color: var(--primary);
+    border: none;
+}
+
+
+.feature-toggle:hover {
+    background-color: var(--primary-dark);
+    color: #ffffff;
+}
+
+
+/* ============================================
+   FEATURE CARDS
+============================================ */
+
+.feature-card {
+    min-height: 300px;
+
+    background-color: var(--primary-light);
+
+    border: 7px solid var(--primary);
+
+    border-radius: 30px;
+
+    padding: 30px 25px;
+
+    box-shadow:
+        0 4px 8px rgba(0, 0, 0, 0.15);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.feature-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+/* ============================================
+   FEATURE ICON
+============================================ */
+
+.feature-icon {
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #ffffff;
+
+    color: var(--primary);
+
+    border-radius: 50%;
+
+    margin-bottom: 20px;
+
+    font-size: 1.8rem;
+}
+
+
+/* ============================================
+   CARD TEXT
+============================================ */
+
+.feature-card h4 {
+    color: #e62263;
+
+    font-size: 1.6rem;
+
+    font-weight: 600;
+
+    margin-bottom: 15px;
+}
+
+
+.feature-card p {
+    color: #111111;
+
+    font-size: 1rem;
+
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+}
+
+
+.card-details {
+    background-color: var(--primary);
+
+    color: #ffffff;
+
+    border: none;
+
+    min-width: 120px;
+}
+
+
+.card-details:hover {
+    background-color: var(--primary-dark);
+}
+
+
+/* ============================================
+   MODAL
+============================================ */
+
+.modal-content {
+    border: none;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+
+.modal-header {
+    background-color: var(--primary);
+
+    color: #ffffff;
+}
+
+
+.modal-title {
+    font-weight: 600;
+}
+
+
+.modal-body {
+    color: #111111;
+
+    font-size: 1rem;
+
+    line-height: 1.7;
+
+    padding: 30px;
+}
+
+
+.modal-close-btn {
+    background-color: var(--primary);
+
+    color: #ffffff;
+
+    border: none;
+}
+
+
+.modal-close-btn:hover {
+    background-color: var(--primary-dark);
+
+    color: #ffffff;
+}
+
+
+/* ============================================
+   BACK TO TOP
+============================================ */
+
+#backToTop {
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    width: 50px;
+    height: 50px;
+
+    display: none;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background-color: var(--primary);
+
+    color: #ffffff;
+
+    font-size: 1.3rem;
+
+    z-index: 9999;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+
+#backToTop:hover {
+    background-color: var(--primary-dark);
+
+    transform: translateY(-3px);
+}
+
+
+/* ============================================
+   FOOTER
+============================================ */
+
+.site-footer {
+    background-color: #ffffff;
+
+    color: #111111;
+
+    padding: 25px 15px;
+
+    border-top: 4px solid var(--primary);
+}
+
+
+.site-footer strong {
+    color: var(--primary);
+}
+
+
+/* ============================================
+   TABLET
+   Bootstrap md = 768px
+============================================ */
+
+@media (max-width: 991.98px) {
+
+    .welcome-heading {
+        font-size: 4rem;
+    }
+
+    .brand-heading {
+        font-size: 2.8rem;
+    }
+
+    .hero-section {
+        min-height: 480px;
+    }
+
+}
+
+
+/* ============================================
+   MOBILE
+   Bootstrap sm = 576px
+============================================ */
+
+@media (max-width: 575.98px) {
+
+    .top-banner {
+        padding: 18px 10px;
+    }
+
+    .top-banner h2 {
+        font-size: 1.3rem;
+    }
+
+
+    .hero-section {
+        min-height: 450px;
+
+        padding: 40px 15px 20px;
+    }
+
+
+    .logo-badge {
+        width: 80px;
+        height: 80px;
+    }
+
+
+    .logo-image {
+        width: 60px;
+        height: 60px;
+    }
+
+
+    .welcome-heading {
+        font-size: 3rem;
+    }
+
+
+    .brand-heading {
+        font-size: 2rem;
+
+        line-height: 1.2;
+    }
+
+
+    .pink-text,
+    .blue-text {
+        display: block;
+    }
+
+
+    .button-container .btn {
+        width: 100%;
+
+        max-width: 220px;
+    }
+
+
+    .features-container {
+        padding: 20px 15px 40px;
+    }
+
+
+    .section-title {
+        font-size: 1.6rem;
+    }
+
+
+    .feature-card {
+        min-height: auto;
+
+        padding: 25px 20px;
+    }
+
+
+    .feature-card h4 {
+        font-size: 1.4rem;
+    }
+
+
+    #backToTop {
+        right: 15px;
+        bottom: 15px;
+    }
+
+}
+
+
+/* ============================================
+   ACCESSIBILITY
+============================================ */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}

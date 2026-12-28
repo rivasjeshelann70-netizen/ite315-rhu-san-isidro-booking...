@@ -1,0 +1,318 @@
+:root {
+    --primary: #B85F70;
+    --header: #D98C9F;
+    --light: #FFF8FA;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--light);
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.site-header .navbar {
+    background: var(--header);
+    min-height: 68px;
+}
+
+.brand-logo,
+.profile-logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: contain;
+    background: #fff;
+    padding: 4px;
+}
+
+.navbar-brand span {
+    font-size: 14px;
+    line-height: 1.05;
+}
+
+.navbar-brand small {
+    display: block;
+    font-size: 13px;
+}
+
+.nav-link {
+    color: #fff !important;
+}
+
+.nav-link:hover,
+.nav-link:focus,
+.nav-link.active {
+    color: #fff !important;
+}
+
+.btn-book {
+    background: var(--primary);
+    color: #fff;
+    border: 0;
+    padding: 10px 18px;
+}
+
+.btn-book:hover {
+    background: #914657;
+    color: #fff;
+}
+
+.contact-page h1 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.contact-info > div {
+    display: flex;
+    gap: 18px;
+    margin: 20px 0;
+    align-items: flex-start;
+}
+
+.contact-info i {
+    font-size: 31px;
+    width: 32px;
+}
+
+.contact-info span {
+    font-size: 12px;
+}
+
+.contact-info strong {
+    display: block;
+}
+
+.contact-photo {
+    width: 100%;
+    height: 265px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.contact-form,
+.find-card {
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 14px;
+    background: #fffafa;
+}
+
+.contact-form h2,
+.find-card h2 {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.contact-form p {
+    font-size: 11px;
+}
+
+.contact-form label {
+    font-weight: 700;
+    font-size: 11px;
+    display: block;
+    margin-top: 7px;
+}
+
+.form-control,
+.form-select {
+    background: #fff7f9;
+    border: 1px solid #e2d8db;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.error {
+    color: #c52d3f;
+    font-size: 10px;
+    min-height: 12px;
+}
+
+.send-btn {
+    background: var(--primary);
+    color: #fff;
+}
+
+.send-btn:hover {
+    background: #914657;
+    color: #fff;
+}
+
+.map-placeholder {
+    height: 165px;
+    background: #ddd9db;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 15px 0;
+}
+
+.map-placeholder i {
+    font-size: 60px;
+    color: #000;
+}
+
+.find-card h3 {
+    font-size: 16px;
+}
+
+.find-card p {
+    font-size: 12px;
+}
+
+.faq-section {
+    padding: 20px 8%;
+}
+
+.faq-section h2 {
+    font-size: 25px;
+}
+
+.faq-section > p {
+    font-size: 12px;
+}
+
+.accordion-item {
+    border: 1px solid #333;
+    border-radius: 10px !important;
+    margin: 15px 0;
+    overflow: hidden;
+    background: #fffafa;
+}
+
+.accordion-button {
+    font-weight: 700;
+    background: #fffafa;
+}
+
+.accordion-button:not(.collapsed) {
+    background: #fff0f3;
+    color: #222;
+    box-shadow: none;
+}
+
+.site-footer {
+    background: #BB6175;
+    color: #fff;
+}
+
+.site-footer h2 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+}
+
+.site-footer p {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    line-height: 1.03;
+}
+
+.site-footer a {
+    color: #fff;
+    display: block;
+    margin-bottom: 12px;
+    font-family: Georgia, serif;
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+}
+
+.social-links a {
+    width: 48px;
+    height: 48px;
+    background: #fff;
+    color: #111;
+    border-radius: 5px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 29px;
+}
+
+.contact-heading {
+    margin-top: 30px;
+}
+
+.phone {
+    font-size: 15px !important;
+}
+
+.site-footer hr {
+    border-top: 3px solid #fff;
+    opacity: .8;
+}
+
+.copyright {
+    font-family: Arial, sans-serif !important;
+    font-size: 15px !important;
+}
+
+.back-to-top {
+    display: none;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1000;
+    width: 45px;
+    height: 45px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #fff;
+}
+
+.navbar-brand,
+.profile-text {
+    color: #fff;
+}
+
+.navbar-brand span,
+.navbar-brand small {
+    color: #fff;
+}
+
+@media (max-width: 991.98px) {
+
+    .profile-text,
+    .profile-logo {
+        display: none;
+    }
+
+}
+
+@media (max-width: 575.98px) {
+
+    .navbar-brand span {
+        font-size: 12px;
+    }
+
+    .navbar-brand small {
+        font-size: 11px;
+    }
+
+    .brand-logo {
+        width: 42px;
+        height: 42px;
+    }
+
+    .contact-photo {
+        height: 220px;
+    }
+
+    .faq-section {
+        padding: 20px 0;
+    }
+
+    .site-footer p {
+        font-size: 16px;
+    }
+
+}

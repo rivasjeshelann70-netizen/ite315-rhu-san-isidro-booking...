@@ -1,0 +1,892 @@
+/* ============================================
+   RHU SAN ISIDRO
+   PREGNANT HEALTHCARE BOOKING
+   LOGIN PAGE
+============================================ */
+
+
+/* ============================================
+   RESET
+============================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-color: #fcf9f9;
+
+    color: #222222;
+}
+
+
+/* ============================================
+   COLORS
+============================================ */
+
+:root {
+    --primary: #B85F70;
+    --primary-dark: #914657;
+    --button-color: #9E485E;
+    --button-hover: #873C50;
+    --primary-light: #f8e9ed;
+
+    --border: #c7bebe;
+
+    --text: #222222;
+
+    --white: #ffffff;
+}
+
+
+/* ============================================
+   MAIN CONTAINER
+============================================ */
+
+.login-container {
+    min-height: 100vh;
+
+    display: flex;
+
+    width: 100%;
+}
+
+
+/* ============================================
+   LEFT IMAGE PANEL
+============================================ */
+
+.left-panel {
+    width: 50%;
+
+    min-height: 100vh;
+
+    background-color: #cb7781;
+
+    overflow: hidden;
+}
+
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* ============================================
+   RIGHT PANEL
+============================================ */
+
+.right-panel {
+    width: 50%;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: #fcf9f9;
+
+    padding: 40px 30px;
+}
+
+
+.form-wrapper {
+    width: 100%;
+
+    max-width: 480px;
+}
+
+
+/* ============================================
+   BRAND HEADER
+============================================ */
+
+.brand-header {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+
+.logo-circle {
+    width: 65px;
+    height: 65px;
+
+    border-radius: 50%;
+
+    background-color: #e2dede;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+}
+
+
+.logo-img {
+    width: 70%;
+    height: auto;
+
+    object-fit: contain;
+}
+
+
+.brand-title h2 {
+    font-size: 1.35rem;
+
+    color: var(--primary);
+
+    font-weight: 600;
+
+    margin: 0 0 3px;
+}
+
+
+.brand-title p {
+    font-size: 0.82rem;
+
+    color: #333333;
+
+    line-height: 1.25;
+
+    margin: 0;
+}
+
+
+/* ============================================
+   WELCOME
+============================================ */
+
+.welcome-text {
+    text-align: center;
+
+    margin-bottom: 25px;
+}
+
+
+.welcome-text h3 {
+    font-size: 0.95rem;
+
+    font-weight: 600;
+
+    letter-spacing: 0.5px;
+
+    color: #222222;
+
+    margin-bottom: 6px;
+
+    font-family:
+        "Times New Roman",
+        Georgia,
+        serif;
+}
+
+
+.welcome-text p {
+    font-size: 0.85rem;
+
+    color: #444444;
+
+    margin: 0;
+}
+
+
+/* ============================================
+   INPUT GROUP
+============================================ */
+
+.input-group-custom {
+    margin-bottom: 15px;
+}
+
+
+.input-group-custom label {
+    display: block;
+
+    font-size: 0.82rem;
+
+    color: #222222;
+
+    margin-bottom: 5px;
+}
+
+
+.input-group-custom .form-control {
+    padding: 10px 12px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 7px;
+
+    background-color: #ffffff;
+
+    font-size: 0.9rem;
+
+    color: #333333;
+}
+
+
+.input-group-custom .form-control:focus {
+    border-color: var(--primary);
+
+    box-shadow:
+        0 0 0 0.2rem rgba(184, 95, 112, 0.15);
+}
+
+
+/* ============================================
+   PASSWORD WRAPPER
+============================================ */
+
+.password-wrapper {
+    position: relative;
+}
+
+
+.password-wrapper .form-control {
+    padding-right: 48px;
+}
+
+
+/* ============================================
+   PASSWORD EYE BUTTON
+============================================ */
+
+.password-toggle {
+    position: absolute;
+
+    right: 10px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    border: none;
+
+    background: transparent;
+
+    color: #777777;
+
+    cursor: pointer;
+
+    font-size: 1.1rem;
+
+    padding: 5px;
+
+    z-index: 5;
+}
+
+
+.password-toggle:hover {
+    color: var(--primary);
+}
+
+
+.password-toggle:focus {
+    outline: 2px solid var(--primary);
+
+    outline-offset: 2px;
+
+    border-radius: 4px;
+}
+
+
+/* ============================================
+   PASSWORD HELP
+============================================ */
+
+.password-help {
+    margin-top: 5px;
+
+    font-size: 0.72rem;
+
+    color: #777777;
+}
+
+
+/* ============================================
+   FORM OPTIONS
+============================================ */
+
+.form-options {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-top: 8px;
+
+    margin-bottom: 20px;
+}
+
+
+.form-check {
+    margin: 0;
+}
+
+
+.form-check-label {
+    font-size: 0.75rem;
+
+    color: #333333;
+
+    cursor: pointer;
+}
+
+
+.form-check-input:checked {
+    background-color: var(--primary);
+
+    border-color: var(--primary);
+}
+
+
+.forgot-password {
+    color: #333333;
+
+    font-size: 0.75rem;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+
+.forgot-password:hover {
+    color: var(--primary);
+
+    text-decoration: underline;
+}
+
+
+/* ============================================
+   LOGIN BUTTON
+============================================ */
+
+.login-btn {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 12px;
+
+    background-color: var(--button-color);
+
+    color: #ffffff;
+
+    border: none;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    font-size: 0.95rem;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+
+.login-btn i {
+    font-size: 1.05rem;
+}
+
+
+.login-btn:hover {
+    background-color: var(--button-hover);
+
+    color: #ffffff;
+
+    transform: translateY(-1px);
+}
+
+
+.login-btn:active {
+    background-color: #763446;
+
+    transform: translateY(0);
+}
+
+
+/* ============================================
+   GOOGLE BUTTON
+============================================ */
+
+.google-btn-container {
+    margin-top: 15px;
+}
+
+
+.google-btn {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    width: 100%;
+
+    padding: 12px 20px;
+
+    text-decoration: none;
+
+    color: #000000;
+
+    background: #ffffff;
+
+    border: 1px solid #dddddd;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+
+.google-btn:hover {
+    background: #f8f8f8;
+
+    color: #000000;
+
+    transform: translateY(-1px);
+}
+
+
+.google-btn img {
+    width: 22px;
+    height: 22px;
+
+    object-fit: contain;
+}
+
+
+.google-btn span {
+    font-size: 15px;
+
+    font-weight: 500;
+}
+
+
+/* ============================================
+   FACEBOOK BUTTON
+============================================ */
+
+.facebook-btn-container {
+    margin-top: 10px;
+}
+
+
+.facebook-btn {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    width: 100%;
+
+    padding: 12px 20px;
+
+    text-decoration: none;
+
+    color: #000000;
+
+    background: #ffffff;
+
+    border: 1px solid #dddddd;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+
+.facebook-btn:hover {
+    background: #f8f8f8;
+
+    color: #000000;
+
+    transform: translateY(-1px);
+}
+
+
+.facebook-btn img {
+    width: 22px;
+    height: 22px;
+
+    object-fit: contain;
+}
+
+
+.facebook-btn span {
+    font-size: 15px;
+
+    font-weight: 500;
+}
+
+
+/* ============================================
+   CREATE ACCOUNT TEXT
+============================================ */
+
+.signup-text {
+    text-align: center;
+
+    margin-top: 20px;
+
+    margin-bottom: 0;
+
+    font-size: 0.82rem;
+
+    color: #444444;
+}
+
+
+.signup-text a {
+    color: var(--primary);
+
+    font-weight: 600;
+
+    text-decoration: none;
+}
+
+
+.signup-text a:hover {
+    color: var(--primary-dark);
+
+    text-decoration: underline;
+}
+
+
+/* ============================================
+   MODAL
+============================================ */
+
+.modal-content {
+    border: none;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+}
+
+
+.modal-header {
+    background-color: var(--primary);
+
+    color: #ffffff;
+}
+
+
+.modal-title {
+    font-weight: 600;
+}
+
+
+.modal-body {
+    color: #222222;
+
+    line-height: 1.6;
+}
+
+
+.modal-footer {
+    border-top: none;
+}
+
+
+.reset-btn,
+.modal-home-btn {
+    background-color: var(--button-color);
+
+    color: #ffffff;
+
+    border: none;
+
+    padding: 10px 25px;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+}
+
+
+.reset-btn:hover,
+.modal-home-btn:hover {
+    background-color: var(--button-hover);
+
+    color: #ffffff;
+}
+
+
+/* ============================================
+   RESET MESSAGE
+============================================ */
+
+.reset-message {
+    margin-top: 8px;
+
+    font-size: 0.8rem;
+}
+
+
+/* ============================================
+   SUCCESS ICON
+============================================ */
+
+.success-icon {
+    color: var(--primary);
+
+    font-size: 4rem;
+
+    margin-bottom: 10px;
+}
+
+
+.modal-body h4 {
+    color: var(--primary);
+
+    margin-bottom: 10px;
+}
+
+
+/* ============================================
+   BOOTSTRAP VALIDATION
+============================================ */
+
+.was-validated .form-control:valid,
+.form-control.is-valid {
+    border-color: #198754;
+}
+
+
+.was-validated .form-control:invalid,
+.form-control.is-invalid {
+    border-color: #dc3545;
+}
+
+
+/* ============================================
+   BACK TO TOP
+============================================ */
+
+#backToTop {
+    display: none;
+
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    width: 42px;
+    height: 42px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background-color: var(--primary);
+
+    color: #ffffff;
+
+    cursor: pointer;
+
+    z-index: 1000;
+
+    transition: 0.3s ease;
+}
+
+
+#backToTop:hover {
+    background-color: var(--primary-dark);
+
+    transform: translateY(-3px);
+}
+
+
+/* ============================================
+   TABLET
+   768px - 991px
+============================================ */
+
+@media (max-width: 991.98px) {
+
+    .left-panel {
+        width: 45%;
+    }
+
+
+    .right-panel {
+        width: 55%;
+
+        padding: 30px 20px;
+    }
+
+
+    .form-wrapper {
+        max-width: 440px;
+    }
+
+}
+
+
+/* ============================================
+   MOBILE
+   ≤767px
+============================================ */
+
+@media (max-width: 767.98px) {
+
+    .login-container {
+        min-height: 100vh;
+    }
+
+
+    .right-panel {
+        width: 100%;
+
+        min-height: 100vh;
+
+        padding: 30px 20px;
+    }
+
+
+    .form-wrapper {
+        max-width: 500px;
+    }
+
+
+    .brand-header {
+        justify-content: center;
+
+        text-align: left;
+    }
+
+
+    .welcome-text {
+        margin-bottom: 20px;
+    }
+
+}
+
+
+/* ============================================
+   SMALL MOBILE
+   ≤576px
+============================================ */
+
+@media (max-width: 575.98px) {
+
+    .right-panel {
+        padding: 25px 15px;
+    }
+
+
+    .brand-header {
+        gap: 10px;
+    }
+
+
+    .logo-circle {
+        width: 55px;
+        height: 55px;
+    }
+
+
+    .brand-title h2 {
+        font-size: 1.15rem;
+    }
+
+
+    .brand-title p {
+        font-size: 0.72rem;
+    }
+
+
+    .welcome-text h3 {
+        font-size: 0.85rem;
+    }
+
+
+    .welcome-text p {
+        font-size: 0.78rem;
+    }
+
+
+    .input-group-custom .form-control {
+        padding: 9px 10px;
+    }
+
+
+    .login-btn {
+        font-size: 0.9rem;
+
+        padding: 11px;
+    }
+
+
+    .google-btn,
+    .facebook-btn {
+        font-size: 0.82rem;
+    }
+
+
+    .form-options {
+        font-size: 0.72rem;
+    }
+
+}
+
+
+/* ============================================
+   ACCESSIBILITY
+============================================ */
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+
+    outline: 3px solid rgba(184, 95, 112, 0.4);
+
+    outline-offset: 2px;
+}
